@@ -1,4 +1,4 @@
-# telegram_bot-vays_vape
+# telegram_bot
 
 To install dependencies:
 
